@@ -63,7 +63,7 @@ Open `http://localhost:8000` in your browser.
 ## Screenshots
 
 > Add 1–2 screenshots (such as the main triage workbench, Sigma Rule Studio, or Process Lineage Graph) to a `docs/` folder and link them below:
-> - `![NetraShield SOC Workbench](./docs/workbench.png)`
+> - `![NetraShield SOC Workbench](/docx/alert.png)`
 > - `![Process Lineage & Sigma Studio](./docs/process-tree.png)`
 
 ---
